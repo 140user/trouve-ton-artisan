@@ -20,15 +20,14 @@ Exécutez d'abord creation_bdd.sql (structure).
 Exécutez ensuite alimentation_bdd.sql (données).
 
 3. Lancement du Backend
-Bash
+   
 cd backend
 npm install
 npm start
 
-4. Lancement du Frontend
+5. Lancement du Frontend
 Ouvrez un nouveau terminal :
 
-Bash
 cd frontend
 npm install
 npm start
